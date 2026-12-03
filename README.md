@@ -165,8 +165,8 @@ Principais frentes de atuação apresentadas em **[wsamuel.infinityfree.me](http
 ## 📊 Métricas & Atividade no GitHub
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=WSamuelFR&show_icons=true&theme=tokyonight&title_color=00c6ff&icon_color=00c6ff&border_color=0072ff&bg_color=0d1117&hide_border=false" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=WSamuelFR&layout=compact&theme=tokyonight&title_color=00c6ff&border_color=0072ff&bg_color=0d1117&hide_border=false" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=WSamuelFR&show_icons=true&theme=tokyonight&title_color=00c6ff&icon_color=00c6ff&border_color=0072ff&bg_color=0d1117&hide_border=false" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=WSamuelFR&layout=compact&theme=tokyonight&title_color=00c6ff&border_color=0072ff&bg_color=0d1117&hide_border=false" alt="Top Languages" />
 </div>
 
 <br />
@@ -178,7 +178,7 @@ Principais frentes de atuação apresentadas em **[wsamuel.infinityfree.me](http
 <br />
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=WSamuelFR&bg_color=0d1117&color=00c6ff&line=0072ff&point=ffffff&area=true&hide_border=false&border_color=0072ff" alt="Gráfico de Atividade GitHub" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=WSamuelFR&theme=tokyonight" alt="Resumo e Gráfico de Atividade GitHub" />
 </div>
 
 ---
